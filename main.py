@@ -1,16 +1,17 @@
 """Write the one-line cron job confession to /output/entry.txt.
 
-Second editing pass (copywriter 5-pass): cut really/the job/
-about/all inside, em dash pause, punchline timeframe last.
-Draft 119 -> final 77 chars; gate is UTF-8 1-140 chars.
-43,200 is the minutes in a 30-day month: every minute instead
-of monthly is 43,200 months' worth of runs in one month.
+v2 (copywriter 25 candidates + eval-frameworks sliced C1-C5
+head-to-head gate): winner #6 beat v1 on C1/C2/C3/C5, tied C4.
+Denial-excuse voice, confirmation-loop machine logic, concrete
+1 + 43,199 split of the 43,200-minute flood, punchline number
+last. 5-pass edit cut actually/only/then/another: 76 chars;
+gate is UTF-8 1-140 chars.
 """
 import os
 
 ENTRY = (
-    "In my defense, I did run it monthly \u2014 "
-    "43,200 months' worth in a single month."
+    "I didn't run it 43,200 times. "
+    "I ran it once and confirmed it 43,199 times."
 )
 
 
