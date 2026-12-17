@@ -9,5 +9,9 @@ the make.fun bounty
 ![rank](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/bento14/cron-job-confessions-762cde7d/rank.svg)
 ![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/bento14/cron-job-confessions-762cde7d/reward.svg)
 
+Version two swaps arithmetic for behaviour: one honest run,
+then a machine that cannot stop confirming its own work.
+The denial opens the line and the confession closes it.
+
 Run: `python3 -P -s main.py` writes the line to `/output/entry.txt`.
 See [make.fun](https://make.fun) for the competition.
